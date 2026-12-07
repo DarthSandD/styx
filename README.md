@@ -31,6 +31,7 @@ Styx works in Claude Code only, and it always loads on Auto unless you say other
 | Styx Auto | `Styx, build a landing page` | Default. Styx picks the skill, ranks it, and combines it if needed. |
 | Styx Manual Pick | `Styx manual, frontend-design, build a landing page` | You name the skill. Styx loads exactly that one, no auto override. |
 | Styx Combine | `Styx combine, frontend-design plus design-loop, build a landing page` | Compatible skills in sequence, at most 3, never conflicting pairs together. |
+| Styx Combine-All | `Styx combine all, build a landing page` | Slow. Every compatible skill for the task in sequence, one at a time, winner only on a clash. |
 
 ## Examples
 
@@ -62,6 +63,7 @@ Great means tested and passed in a real task. Good means installed but not yet t
 | styx-auto-SKILL.md | Auto mode skill |
 | styx-manual-pick-SKILL.md | Manual Pick mode skill |
 | styx-combine-SKILL.md | Combine mode skill |
+| styx-combine-all-SKILL.md | Combine-All mode skill |
 | darren-labs-router-SKILL.md | Original router skill |
 | darren-labs-verify-SKILL.md | Original verification gate |
 | INDEX.md | Skill library index, by category |

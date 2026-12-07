@@ -117,11 +117,33 @@ After every real task test, update this file:
 - The library grows, the ranking is what makes it usable. A
   library without ranking is just a folder.
 
+
+## Step 6: Combine-All mode
+
+Slow, thorough mode, added 2026-12-07. The task runs through every
+compatible skill from the matching categories, in sequence, instead
+of picking at most 3.
+
+- Collect every skill from the matching categories, ranked by test
+  evidence first, then specificity, relevance, stars, token cost.
+- Clash rule still applies per group: one winner per primary action,
+  skipped skills stated with reason.
+- One skill at a time in context. Load a skill, apply it to the
+  current state of the work, hand the result to the next skill.
+  Never load two skill files at once. This is what makes it
+  different from loading the whole library, which stays rejected.
+- Skip what cannot run: missing API key, paid core, hook, installer,
+  or a tool that is not installed. State the skip and the reason.
+- Safety valve: stop after 12 skills, report the rest as unrun.
+- Verify at the end, and record the run: skills in order, what each
+  changed, skipped skills and why.
+
 ## What this logic does not do
 
 - It does not load all skills at once. That was tested and
   rejected: long files dilute compliance, and conflicting skills
-  cancel each other out.
+  cancel each other out. Combine-All is the exception in form only:
+  it runs skills one at a time in sequence, never all at once.
 - It does not rebrand upstream skills as Darren Labs work.
   Upstream skills keep their original credit and license.
   Darren Labs skills are only the router and the verify gate,
