@@ -1,52 +1,52 @@
-# Styx, how to use it
+# StyxSkills, how to use it
 
-Styx is NOT a separate repo. Styx is the skill route, called
+StyxSkills is NOT a separate repo. StyxSkills is the skill route, called
 by one command.
 
 ## The command
 
 In Claude Code, and in Muse routing, call it like this:
 
-- Styx, then your task
-- /styx, then your task, in Claude Code
+- StyxSkills, then your task
+- /styxskills, then your task, in Claude Code
 
 That one command is the entry point. You do not load 134
-skills, you do not name a library file, you just call Styx.
+skills, you do not name a library file, you just call StyxSkills.
 
 ## Three modes, under the same command
 
-- Styx Auto: "Styx, build a landing page"
-  Styx picks the skill, ranks by test evidence first, loads
-  at most 3 compatible skills, winner only on a clash, and
+- StyxSkills Auto: "StyxSkills, build a landing page"
+  StyxSkills picks the skill, ranks by test evidence first, loads
+  at most 11 compatible skills, winner only on a clash, and
   states the skipped skill.
 
-- Styx Manual Pick: "Styx manual, frontend-design, build a
+- StyxSkills Manual Pick: "StyxSkills manual, frontend-design, build a
   landing page"
-  You name the skill. Styx loads exactly that skill, no auto
+  You name the skill. StyxSkills loads exactly that skill, no auto
   override, no extra skills.
 
-- Styx Combine: "Styx combine, frontend-design plus design-loop,
+- StyxSkills Combine: "StyxSkills combine, frontend-design plus design-loop,
   build a landing page"
-  Styx loads compatible skills in sequence, at most 3, never
+  StyxSkills loads compatible skills in sequence, at most 11, never
   conflicting pairs together. Build first, critique second.
   Code, test, verify, in that order.
 
 ## Examples
 
-- "Styx, review this diff before shipping"
+- "StyxSkills, review this diff before shipping"
   Auto picks waza-check, skips requesting-code-review, with reason.
 
-- "Styx manual, manim-video, make a simple video"
+- "StyxSkills manual, manim-video, make a simple video"
   Loads only manim-video, first rule: define the core visual
   thesis in one sentence.
 
-- "Styx combine, karpathy plus TDD plus verify, write a todo CLI"
+- "StyxSkills combine, karpathy plus TDD plus verify, write a todo CLI"
   Loads karpathy-guidelines, then test-driven-development, then
   darren-labs-verify, in sequence, red first, then green, then check.
 
 ## Rules, always on
 
-- At most 3 skills per task.
+- At most 11 skills per task.
 - Clash: winner only, skipped skill stated.
 - No skill: if no row hits, say so, do not invent a skill.
 - Verify before saying done, with named evidence.
@@ -58,7 +58,7 @@ skills, you do not name a library file, you just call Styx.
 This rule applies only in Claude Code, not in Muse, not in
 other agents, and not in other sessions.
 
-- In Claude Code, Styx always loads on Auto at the start of
+- In Claude Code, StyxSkills always loads on Auto at the start of
   any coding, design, or video task, unless the user explicitly
   says Manual Pick or Combine.
 - Great picker: rank by test evidence first, then specificity,

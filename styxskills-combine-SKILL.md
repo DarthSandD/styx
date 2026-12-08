@@ -1,9 +1,9 @@
 ---
-name: styx-combine
-description: Styx Combine. Use when a task needs more than one skill and they are compatible. Combine at most 3 in sequence, never in parallel as equals, never conflicting pairs. Domain first, quality bar second, verification third. Frontend-design plus design-loop is build first, critique second. Karpathy plus TDD plus verification is code, test, check, in that order.
+name: styxskills-combine
+description: StyxSkills Combine. Use when a task needs more than one skill and they are compatible. Combine at most 11 in sequence, never in parallel as equals, never conflicting pairs. Domain first, quality bar second, verification third. Frontend-design plus design-loop is build first, critique second. Karpathy plus TDD plus verification is code, test, check, in that order.
 ---
 
-# Styx - Combine
+# StyxSkills - Combine
 
 Combine, do not dump.
 

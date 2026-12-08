@@ -89,10 +89,10 @@ Clash rule, in order:
 4. If no winner is clear, ask Darren for one choice, with the
    two options and a recommendation. Do not guess.
 
-## Step 4: Combine compatible skills, at most 3
+## Step 4: Combine compatible skills, at most 11
 
 A task may need more than one skill, if they are compatible and
-in sequence. Maximum 3 per task, in this order:
+in sequence. Maximum 11 per task, in this order:
 1. Domain skill, most specific: frontend-design, test-driven-
    development, rea, design-loop, etc.
 2. Quality bar, if coding: karpathy-guidelines or coding-standards,
@@ -101,6 +101,8 @@ in sequence. Maximum 3 per task, in this order:
 3. Verification, if a build: darren-labs-verify or verification-
    before-completion, but not both. Darren Labs Verify wins for
    Darren's own builds, because it includes his pre-send gate.
+4. Further compatible skills may follow in sequence after verification,
+   up to 11 total.
 
 If the domain skill already includes verification, skip step 3.
 If the task is only a review, skip step 2. Never load a skill
@@ -122,7 +124,7 @@ After every real task test, update this file:
 
 Slow, thorough mode, added 2026-12-07. The task runs through every
 compatible skill from the matching categories, in sequence, instead
-of picking at most 3.
+of picking at most 11.
 
 - Collect every skill from the matching categories, ranked by test
   evidence first, then specificity, relevance, stars, token cost.

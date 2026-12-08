@@ -1,6 +1,6 @@
 # Claude Skills Library Index, 2026-11-02, 134 SKILL.md files
 
-Router rule: pick at most 3 per task, winner only on a clash.
+Router rule: pick at most 11 per task, winner only on a clash.
 Great, tested: karpathy-guidelines, test-driven-development,
 frontend-design, design-loop, waza-check, context-budget,
 coding-standards, rea, darren-labs-router, darren-labs-verify.

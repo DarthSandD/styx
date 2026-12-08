@@ -24,10 +24,11 @@ Full logic: ~/workspace/claude-skills-library/ROUTING-LOGIC.md
    line. Example: waza-check wins over requesting-code-review for
    a diff review, because it is report-only and matches Darren's
    approval rules. Never load both conflicting skills.
-4. Combine, at most 3, in sequence only if compatible: 1 domain
+4. Combine, at most 11, in sequence only if compatible: 1 domain
    skill, 2 quality bar (karpathy-guidelines or coding-standards,
    not both), 3 verification (darren-labs-verify or
-   verification-before-completion, not both). Frontend-design
+   verification-before-completion, not both), then further compatible
+   skills as the task needs them, up to 11 total. Frontend-design
    plus design-loop is compatible in sequence, build first,
    critique second, not in parallel as equals.
 5. Load only those skills. State each name and path in your first

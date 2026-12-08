@@ -1,50 +1,50 @@
-# Styx
+# StyxSkills
 
-**One command to route skills. Call Styx, then your task.**
+**One command to route skills. Call StyxSkills, then your task.**
 
-Styx picks the right skill for the job, combines compatible ones, and skips conflicting ones, with a reason every time. You do not load a whole library, and you do not guess which skill to use.
+StyxSkills picks the right skill for the job, combines compatible ones, and skips conflicting ones, with a reason every time. You do not load a whole library, and you do not guess which skill to use.
 
-![Styx hero](styx-hero.webp)
+![StyxSkills hero](styx-hero.webp)
 
 ## Quick start
 
 In Claude Code, type:
 
 ```
-Styx, build a landing page
+StyxSkills, build a landing page
 ```
 
 Or, as a slash command:
 
 ```
-/styx, build a landing page
+/styxskills, build a landing page
 ```
 
-That is it. Styx is the entry point. It loads at most 3 skills for that task, never all of them.
+That is it. StyxSkills is the entry point. It loads at most 11 skills for that task, never all of them.
 
-Styx works in Claude Code only, and it always loads on Auto unless you say otherwise.
+StyxSkills works in Claude Code only, and it always loads on Auto unless you say otherwise.
 
 ## Three modes
 
 | Mode | How to call it | What it does |
 | :--- | :--- | :--- |
-| Styx Auto | `Styx, build a landing page` | Default. Styx picks the skill, ranks it, and combines it if needed. |
-| Styx Manual Pick | `Styx manual, frontend-design, build a landing page` | You name the skill. Styx loads exactly that one, no auto override. |
-| Styx Combine | `Styx combine, frontend-design plus design-loop, build a landing page` | Compatible skills in sequence, at most 3, never conflicting pairs together. |
-| Styx Combine-All | `Styx combine all, build a landing page` | Slow. Every compatible skill for the task in sequence, one at a time, winner only on a clash. |
+| StyxSkills Auto | `StyxSkills, build a landing page` | Default. StyxSkills picks the skill, ranks it, and combines it if needed. |
+| StyxSkills Manual Pick | `StyxSkills manual, frontend-design, build a landing page` | You name the skill. StyxSkills loads exactly that one, no auto override. |
+| StyxSkills Combine | `StyxSkills combine, frontend-design plus design-loop, build a landing page` | Compatible skills in sequence, at most 11, never conflicting pairs together. |
+| StyxSkills Combine-All | `StyxSkills combine all, build a landing page` | Slow. Every compatible skill for the task in sequence, one at a time, winner only on a clash. |
 
 ## Examples
 
-- `Styx, review this diff before shipping`
+- `StyxSkills, review this diff before shipping`
   Picks waza-check, skips requesting-code-review, and says why.
 
-- `Styx manual, manim-video, make a simple video`
+- `StyxSkills manual, manim-video, make a simple video`
   Loads only manim-video. First rule: define the core visual thesis in one sentence.
 
-- `Styx combine, karpathy plus TDD plus verify, write a todo CLI`
+- `StyxSkills combine, karpathy plus TDD plus verify, write a todo CLI`
   Loads karpathy-guidelines, then test-driven-development, then verify, in that order. Test first, then code, then check.
 
-## How Styx picks, in plain language
+## How StyxSkills picks, in plain language
 
 1. Read your task in one line.
 2. Rank skills by test evidence first, then by how specific they are, then by relevance, then by stars, then by token cost. Stars alone never win.
@@ -58,11 +58,11 @@ Great means tested and passed in a real task. Good means installed but not yet t
 
 | File | What it is |
 | :--- | :--- |
-| USAGE.md | How to call Styx, with examples |
+| USAGE.md | How to call StyxSkills, with examples |
 | ROUTING.md | Full ranking, clash, and combine rules |
-| styx-auto-SKILL.md | Auto mode skill |
-| styx-manual-pick-SKILL.md | Manual Pick mode skill |
-| styx-combine-SKILL.md | Combine mode skill |
+| styxskills-auto-SKILL.md | Auto mode skill |
+| styxskills-manual-pick-SKILL.md | Manual Pick mode skill |
+| styxskills-combine-SKILL.md | Combine mode skill |
 | styx-combine-all-SKILL.md | Combine-All mode skill |
 | darren-labs-router-SKILL.md | Original router skill |
 | darren-labs-verify-SKILL.md | Original verification gate |

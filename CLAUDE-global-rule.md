@@ -20,8 +20,8 @@
   no irreversible change without an explicit instruction for that item.
 - In a long session, keep the start of the prompt stable. Do not change
   the front of the context unnecessarily.
-- Styx, Claude environment only, always Auto: at the start of
-  any coding, design, or video task in Claude Code, load Styx
+- StyxSkills, Claude environment only, always Auto: at the start of
+  any coding, design, or video task in Claude Code, load StyxSkills
   first, rank by test evidence first, then specificity, then
-  relevance, then stars, then token cost, at most 3 skills,
+  relevance, then stars, then token cost, at most 11 skills,
   winner only on a clash.
