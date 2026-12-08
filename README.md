@@ -2,7 +2,7 @@
 
 **One command to route skills. Call StyxSkills, then your task.**
 
-StyxSkills picks the right skill for the job, combines compatible ones, and skips conflicting ones, with a reason every time. You do not load a whole library, and you do not guess which skill to use.
+StyxSkills picks the right skill for the job, combines the ones that work together, and skips the ones that clash, with a reason every time. You do not load a whole library, and you do not guess which skill to use.
 
 ![StyxSkills hero](styx-hero.webp)
 
@@ -49,8 +49,8 @@ StyxSkills works in Claude Code only, and it always loads on Auto unless you say
 1. Read your task in one line.
 2. Rank skills by test evidence first, then by how specific they are, then by relevance, then by stars, then by token cost. Stars alone never win.
 3. If two skills clash, keep only the winner, and say which one was skipped and why.
-4. If no skill fits, say so. Never invent a skill, never load all of them.
-5. Verify before saying done, with the exact test output as evidence.
+4. If no skill fits, say so. Never invent a skill, and never load all of them.
+5. Verify before saying done, and show the exact test output as evidence.
 
 Great means tested and passed in a real task. Good means installed but not yet tested. Parked means skipped for a reason, like a proprietary license, no loadable skill file, or a clash with an existing tool. The full ranking is in ROUTING.md.
 
